@@ -35,8 +35,6 @@ Made for the Windows IL2CPP build (Unity 2022.3.50) and tested on the first map 
 
 **The Swift maneuver:** Space three times, Shift+W, then Ctrl.
 
-**Records to beat** (first map): 18.6 m up, 771.2 m far, 91.8 s in the air, 58.3 m deep.
-
 **Install**
 
 1. Download **BepInEx 6 Bleeding Edge**, the file `BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794` or newer, from [builds.bepinex.dev](https://builds.bepinex.dev/projects/bepinex_be).
@@ -77,8 +75,6 @@ The game's own files are not modified. The source code is in [`src`](src/DuckPil
 - В сетевой игре мод сам отключается.
 
 **Фигура «Стриж»:** Space три раза, Shift+W, потом Ctrl.
-
-**Рекорды, которые надо побить** (первая карта): вверх 18,6 м, вдаль 771,2 м, в воздухе 91,8 с, глубина 58,3 м.
 
 **Установка**
 
